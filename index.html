@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Venkateswara Rao Mandava – Python Developer</title>
+<meta name="claude:search" content="Personal portfolio of a Python and full-stack developer from Hyderabad. The page is designed like a printed order receipt: skills, projects, education and certifications are line items, and a Place your order button emails the developer. Bold cobalt blue background with a paper receipt. Similar to a developer resume site or CV page.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Courier+Prime:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#1f3bff;--paper:#fbfaf6;--ink:#141c52;--mute:#5b6290;--hi:#ffe14d;--onbg:#fff;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1a8f}}
+:root[data-theme="dark"]{--bg:#0e1a8f}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Courier Prime","Courier New",monospace;font-size:15px;line-height:1.55}
+.wrap{max-width:1120px;margin:0 auto;padding:40px 20px 80px;display:grid;gap:48px}
+@media(min-width:900px){.wrap{grid-template-columns:1fr 470px;align-items:start;padding-top:64px}.intro{position:sticky;top:64px}}
+.intro{color:var(--onbg)}
+h1{font-family:"Bricolage Grotesque",Impact,sans-serif;font-weight:800;font-size:clamp(2.8rem,9vw,6.4rem);line-height:.92;letter-spacing:-.03em;margin:0 0 28px}
+.intro p{max-width:34ch;font-size:1.15rem;margin:0 0 14px}
+.intro .hint{font-size:.95rem;opacity:.8}
+.receipt{width:100%;max-width:470px;margin:0 auto;animation:print 2.6s cubic-bezier(.3,.6,.3,1) both}
+@keyframes print{from{clip-path:inset(0 0 100% 0)}to{clip-path:inset(0 0 0 0)}}
+.edge{height:10px;background:radial-gradient(circle at 7px 10px,var(--bg) 6px,var(--paper) 6.5px) 0 0/14px 10px repeat-x}
+.edge.b{background:radial-gradient(circle at 7px 0,var(--bg) 6px,var(--paper) 6.5px) 0 0/14px 10px repeat-x}
+.paper{background:var(--paper);padding:22px 26px;position:relative}
+.paper h2{font-size:1rem;margin:26px 0 8px;font-weight:700}
+.paper h2::after{content:"";display:block;border-bottom:2px dashed var(--ink);margin-top:4px}
+.center{text-align:center}
+.shop{font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:1.6rem;line-height:1.1;margin:0}
+.meta{color:var(--mute);margin:2px 0}
+.row{display:flex;align-items:baseline;gap:8px;margin:3px 0}
+.row i{flex:1;border-bottom:2px dotted var(--mute);transform:translateY(-4px);min-width:12px}
+.row b{font-weight:700}
+.row span:last-child{text-align:right;color:var(--mute);max-width:55%}
+.item{margin:14px 0 4px}
+.item .row{font-weight:700}
+.item .row span:last-child{color:var(--ink);font-weight:700}
+.item p{margin:2px 0 6px}
+.item ul{margin:4px 0 0;padding-left:1.2em}
+.item li{margin:2px 0}
+.tag{background:var(--hi);padding:0 4px}
+.total{border-top:2px solid var(--ink);margin-top:22px;padding-top:12px;font-size:1.05rem}
+.total .row{font-weight:700}
+.bar{height:46px;margin:20px auto 6px;width:80%;background:repeating-linear-gradient(90deg,var(--ink) 0 2px,transparent 2px 5px,var(--ink) 5px 6px,transparent 6px 10px,var(--ink) 10px 13px,transparent 13px 15px)}
+.btn{display:block;text-align:center;background:var(--ink);color:var(--paper);text-decoration:none;font-weight:700;font-size:1.1rem;padding:14px;margin-top:18px;border:0;width:100%;font-family:inherit;cursor:pointer}
+.btn:hover{background:var(--bg)}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--hi);outline-offset:3px}
+.stamp{position:absolute;right:22px;bottom:150px;border:4px solid #d6283b;color:#d6283b;font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:1.7rem;padding:2px 12px;transform:rotate(-12deg) scale(1);opacity:0;pointer-events:none;background:rgba(251,250,246,.8)}
+.stamp.on{animation:stamp .35s ease-out forwards}
+@keyframes stamp{from{opacity:0;transform:rotate(-12deg) scale(2.2)}to{opacity:1;transform:rotate(-12deg) scale(1)}}
+@media(prefers-reduced-motion:reduce){.receipt{animation:none}.stamp.on{animation:none;opacity:1}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="intro">
+    <h1>Venkateswara Rao Mandava</h1>
+    <p>I’m a Python developer who builds full-stack web apps with React, Node.js and SQL or MongoDB.</p>
+    <p>Computer Science graduate from Hyderabad, looking for an entry-level Python role.</p>
+    <p class="hint">My two projects are ordering systems, so my portfolio is an order slip. Read it, then place your order.</p>
+  </header>
+
+  <main class="receipt" id="slip">
+    <div class="edge"></div>
+    <div class="paper">
+      <p class="shop center">Venkat’s Code Counter</p>
+      <p class="meta center">Hyderabad, Telangana</p>
+      <p class="meta center" id="date">Order slip</p>
+      <div class="row"><span>Order for</span><i></i><span>You</span></div>
+      <div class="row"><span>Taken by</span><i></i><span>Venkat</span></div>
+      <div class="row"><span>Status</span><i></i><span class="tag">Fresh graduate</span></div>
+
+      <h2>Skills I bring</h2>
+      <div class="row"><span>Python</span><i></i><span>core language</span></div>
+      <div class="row"><span>JavaScript</span><i></i><span>front and back end</span></div>
+      <div class="row"><span>React.js</span><i></i><span>both projects</span></div>
+      <div class="row"><span>Node.js, Express.js</span><i></i><span>both projects</span></div>
+      <div class="row"><span>MongoDB</span><i></i><span>Coffee Day</span></div>
+      <div class="row"><span>MySQL</span><i></i><span>Movie food ordering</span></div>
+      <div class="row"><span>HTML, CSS</span><i></i><span>responsive UIs</span></div>
+      <div class="row"><span>OOP</span><i></i><span>concepts</span></div>
+      <div class="row"><span>Git, GitHub, VS Code</span><i></i><span>dev tools</span></div>
+      <div class="row"><span>Claude Code, Codex CLI, Gemini CLI</span><i></i><span>AI tools</span></div>
+
+      <h2>Projects I’ve built</h2>
+      <div class="item">
+        <div class="row"><span>Coffee Day Website</span><i></i><span>Full-stack</span></div>
+        <p class="meta">React.js, Node.js, Express.js, MongoDB</p>
+        <ul>
+          <li>An online coffee shop ordering system.</li>
+          <li>Responsive React interface for every screen size.</li>
+          <li>Menu browsing, cart management and order placement.</li>
+          <li>Express backend with MongoDB for application data.</li>
+        </ul>
+      </div>
+      <div class="item">
+        <div class="row"><span>Food ordering for movie theaters</span><i></i><span>Full-stack</span></div>
+        <p class="meta">React.js, Node.js, Express.js, MySQL</p>
+        <ul>
+          <li>Lets patrons order snacks and drinks from their seats.</li>
+          <li>Personalized menus, order tracking and payment integration.</li>
+          <li>Customer reviews and order history to build repeat use.</li>
+          <li>Quick, responsive pages in HTML, CSS and JavaScript.</li>
+        </ul>
+      </div>
+
+      <h2>Where I studied</h2>
+      <div class="item"><div class="row"><span>B.Tech, Computer Science</span><i></i><span>2022–2026</span></div>
+        <p class="meta">Aurora’s Technological and Research Institute, Hyderabad. CGPA 7.52</p></div>
+      <div class="item"><div class="row"><span>Intermediate</span><i></i><span>2020–2022</span></div>
+        <p class="meta">Sri Chaitanya Junior College, Khammam. 93.6%</p></div>
+      <div class="item"><div class="row"><span>High school</span><i></i><span>2019–2020</span></div>
+        <p class="meta">Harvest Public School, Khammam. CGPA 10.0</p></div>
+
+      <h2>Certifications</h2>
+      <p style="margin:4px 0">HTML Essentials, Cisco Networking Academy</p>
+      <p style="margin:4px 0">Frontend Development: HTML, CSS, JavaScript</p>
+      <p style="margin:4px 0">Workshop at S.D.V.V.L CAD Center: UI design, Flutter, DevOps</p>
+
+      <div class="total">
+        <div class="row"><span>Items</span><i></i><span>1 Python developer</span></div>
+        <div class="row"><span>Looking for</span><i></i><span>entry-level role</span></div>
+        <div class="row"><span>Phone</span><i></i><a href="tel:+918317591334" style="color:inherit">+91 8317591334</a></div>
+        <div class="row"><span>Email</span><i></i><a href="mailto:venkatmandava01@gmail.com" style="color:inherit">venkatmandava01@gmail.com</a></div>
+      </div>
+      <div class="bar" role="presentation"></div>
+      <p class="meta center">Thank you for reading</p>
+      <a class="btn" id="order" href="mailto:venkatmandava01@gmail.com?subject=Let%E2%80%99s%20talk%20about%20a%20role">Place your order</a>
+      <div class="stamp" id="stamp" aria-live="polite">Order received</div>
+    </div>
+    <div class="edge b"></div>
+  </main>
+</div>
+<script>
+try{document.getElementById("date").textContent="Order slip, "+new Date().toLocaleDateString("en-IN",{day:"numeric",month:"short",year:"numeric"})}catch(e){}
+document.getElementById("order").addEventListener("click",function(){document.getElementById("stamp").classList.add("on")});
+</script>
+</body>
+</html>
